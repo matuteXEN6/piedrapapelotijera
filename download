@@ -1,0 +1,7 @@
+# Ejecutables y compilados
+*.exe
+*.out
+*.o
+juego
+# Editor
+.vscode/
