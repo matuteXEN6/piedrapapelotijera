@@ -1,0 +1,4 @@
+1,Mateo,Piedra,Piedra,Empate
+2,Mateo,Papel,Piedra,Victoria
+3,Mateo,Tijera,Tijera,Empate
+4,Mateo,Papel,Tijera,Derrota
